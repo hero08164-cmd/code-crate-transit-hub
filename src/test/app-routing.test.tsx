@@ -14,6 +14,10 @@ describe("App routing", () => {
   const pages = [
     "/",
     "/about",
+    "/ai-studio",
+    "/watch-time-calculator",
+    "/channel-name-generator",
+    "/youtube-thumbnail-downloader",
     "/features",
     "/founder",
     "/mcp",

@@ -77,7 +77,7 @@ export const pageHtml = `
   <p>These Terms are governed by the laws of India, without regard to conflict-of-law principles. Any disputes will be subject to the exclusive jurisdiction of the courts of India.</p>
 
   <h2 id="contact-terms">12. Contact us</h2>
-  <p>Questions about these Terms can be sent to <a href="mailto:anikkesharwani37@gmail.com">anikkesharwani37@gmail.com</a>, or through the <a href="/contact">Contact page</a>.</p>
+  <p>Questions about these Terms can be sent to <a href="mailto:support@tubepilot.shop">support@tubepilot.shop</a>, or through the <a href="/contact">Contact page</a>.</p>
 
 </article>
 

@@ -95,7 +95,7 @@ export const pageHtml = `
   <p>We may update this policy from time to time. Material changes will be reflected by an updated "Effective date" at the top of this page. Continued use of Tube Pilot after a change constitutes acceptance of the updated policy.</p>
 
   <h2 id="contact-us">11. Contact us</h2>
-  <p>Questions about this policy or your data can be sent to <a href="mailto:anikkesharwani37@gmail.com">anikkesharwani37@gmail.com</a>, or through the <a href="/contact">Contact page</a>.</p>
+  <p>Questions about this policy or your data can be sent to <a href="mailto:support@tubepilot.shop">support@tubepilot.shop</a>, or through the <a href="/contact">Contact page</a>.</p>
 
   <div class="callout">
     <strong>Related resources</strong>

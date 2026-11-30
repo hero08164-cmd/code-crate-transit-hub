@@ -59,7 +59,7 @@ export const pageHtml = `
       <p style="color: var(--text-dim); font-size: 14px; margin-bottom: 12px;">
         Send an email to
         <strong>
-          <a href="mailto:anikkesharwani37@gmail.com" style="color: var(--accent);">anikkesharwani37@gmail.com</a>
+          <a href="mailto:support@tubepilot.shop" style="color: var(--accent);">support@tubepilot.shop</a>
         </strong>
         with the following details:
       </p>
@@ -70,7 +70,7 @@ export const pageHtml = `
       </ul>
 
       <div style="margin-top: 20px;">
-        <a href="mailto:anikkesharwani37@gmail.com?subject=Account%20Deletion%20Request%20-%20Tube Pilot&amp;body=Hello%20Tube Pilot%20Support%2C%0A%0AI%20would%20like%20to%20request%20the%20permanent%20deletion%20of%20my%20Tube Pilot%20account%20and%20all%20associated%20data.%0A%0ARegistered%20Email%20ID%3A%20%0A%0AThank%20you." class="btn btn-primary">
+        <a href="mailto:support@tubepilot.shop?subject=Account%20Deletion%20Request%20-%20Tube Pilot&amp;body=Hello%20Tube Pilot%20Support%2C%0A%0AI%20would%20like%20to%20request%20the%20permanent%20deletion%20of%20my%20Tube Pilot%20account%20and%20all%20associated%20data.%0A%0ARegistered%20Email%20ID%3A%20%0A%0AThank%20you." class="btn btn-primary">
           Send Deletion Email
         </a>
       </div>

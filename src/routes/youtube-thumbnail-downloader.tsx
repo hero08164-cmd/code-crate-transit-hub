@@ -1,25 +1,7 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Download, Image as ImageIcon, Search } from "lucide-react";
-
-function extractVideoId(value: string) {
-  const input = value.trim();
-  if (/^[a-zA-Z0-9_-]{11}$/.test(input)) return input;
-  try {
-    const url = new URL(input);
-    if (url.hostname === "youtu.be" || url.hostname.endsWith(".youtu.be")) return url.pathname.split("/").filter(Boolean)[0] ?? "";
-    if (url.hostname.includes("youtube.com")) {
-      const v = url.searchParams.get("v");
-      if (v) return v;
-      const parts = url.pathname.split("/").filter(Boolean);
-      const marker = parts.findIndex((part) => ["embed", "shorts", "live"].includes(part));
-      if (marker >= 0) return parts[marker + 1] ?? "";
-    }
-  } catch {
-    return "";
-  }
-  return "";
-}
+import { extractYouTubeVideoId } from "@/lib/youtube-video-id";
 
 function ThumbnailDownloaderPage() {
   const [input, setInput] = useState("");
@@ -32,8 +14,8 @@ function ThumbnailDownloaderPage() {
     { label: "Standard quality", file: "sddefault.jpg", note: "Available for supported videos" },
   ];
   function find() {
-    const id = extractVideoId(input);
-    if (!/^[a-zA-Z0-9_-]{11}$/.test(id)) {
+    const id = extractYouTubeVideoId(input);
+    if (!id) {
       setError("Enter a valid YouTube video URL or 11-character video ID.");
       setVideoId("");
       return;
