@@ -56,6 +56,10 @@ Spend less time switching between tasks and more time creating content your audi
 <h3>AI Ideas & Planning</h3>
 <p>Brainstorm video topics and turn a blank page into a clear content concept.</p>
 </article><article class="tp-card">
+<div class="tp-icon">✦</div>
+<h3>Tube Pilot AI Chat</h3>
+<p>Chat with AI inside the app for creator assistance, questions and content planning.</p>
+</article><article class="tp-card">
 <div class="tp-icon">Aa</div>
 <h3>AI Titles & Descriptions</h3>
 <p>Generate title options and descriptions using your video or topic context. Try the <a href="/ai-studio">AI YouTube Title &amp; Description Generator</a>.</p>
@@ -75,6 +79,10 @@ Spend less time switching between tasks and more time creating content your audi
 <div class="tp-icon">◷</div>
 <h3>Upload & Smart Scheduling</h3>
 <p>Upload videos, plan publishing times and manage your upcoming schedule.</p>
+</article><article class="tp-card">
+<div class="tp-icon">◉</div>
+<h3>24/7 Live Video</h3>
+<p>Run continuous live video streams in the app using a selected new or existing video.</p>
 </article><article class="tp-card">
 <div class="tp-icon">↗</div>
 <h3>Video Analytics</h3>
@@ -145,9 +153,9 @@ Tube Pilot is being developed to bring the essential YouTube creator workflow in
 founder <a href="/founder">Anik Kumar</a> that brings the essential YouTube creator
 workflow into one connected place. Instead of juggling separate tools, creators plan,
 package, publish and review their videos from a single workspace.</p>
-<p><strong>Tube Pilot AI</strong> includes AI video ideas and planning, AI titles and
+<p><strong>Tube Pilot AI</strong> includes in-app AI Chat for creator assistance, AI video ideas and planning, AI titles and
 descriptions, hashtags and metadata, a YouTube SEO optimizer, a thumbnail and visual
-workflow, video upload with smart scheduling, video analytics, a channel audit,
+workflow, video upload with smart scheduling, 24/7 Live Video using selected new or existing videos, video analytics, a channel audit,
 Competitor Radar and <a href="/mcp">Tube Pilot MCP</a> for compatible AI assistants.</p>
 <p>The official <strong>Tube Pilot app</strong> is available on Google Play. Download it to
 start creating, or explore the full <a href="/features">YouTube Growth Tools</a> and
