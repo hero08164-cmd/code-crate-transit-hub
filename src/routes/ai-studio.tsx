@@ -78,6 +78,9 @@ function AiStudioPage() {
             This free tool is part of the <Link to="/" className="font-semibold text-[#74146f] underline underline-offset-4">Tube Pilot AI YouTube Creator OS by Bharat Cloud Technologies</Link>.
             Explore our <Link to="/features" className="font-semibold text-[#74146f] underline underline-offset-4">YouTube Growth Tools</Link> for the wider creator workflow.
           </p>
+          <p className="mx-auto mt-3 max-w-2xl rounded-xl border border-[#ead9ec] bg-white px-4 py-3 text-xs leading-5 text-[#756678]">
+            Demo mode: suggestions are generated from local templates, not a live AI model. Review and tailor every suggestion before publishing.
+          </p>
         </div>
 
         <div className="mx-auto max-w-3xl rounded-3xl border border-[#ead9ec] bg-white p-4 shadow-[0_24px_80px_-36px_rgba(91,20,91,0.35)] sm:p-7">
@@ -148,7 +151,6 @@ function AiStudioPage() {
                   {result.hashtags.map((tag) => <span key={tag} className="rounded-full border border-[#e8d5ea] bg-white px-3 py-1.5 text-sm font-medium text-[#782174]">{tag}</span>)}
                 </div>
               </section>
-              <p className="text-xs leading-5 text-[#8b7d8e]">Demo mode: these suggestions are generated locally from topic-based templates, not a live AI model. Review and tailor every suggestion before publishing.</p>
             </div>
           )}
         </div>
