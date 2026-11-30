@@ -33,6 +33,11 @@ export const pageHtml = `
 
   <ul>
     <li>
+      <strong>AI Chat:</strong>
+      Chat with AI inside the Tube Pilot app for creator assistance, questions and content planning.
+    </li>
+
+    <li>
       <strong>AI Ideas:</strong>
       Generate video and content ideas for your YouTube channel.
     </li>
@@ -136,6 +141,11 @@ export const pageHtml = `
   </p>
 
   <ul>
+    <li>
+      <strong>24/7 Live Video:</strong>
+      Run continuous live video streams in the Tube Pilot app using a selected new or existing video.
+    </li>
+
     <li>
       <strong>Video Analytics:</strong>
       Review available video performance information.
